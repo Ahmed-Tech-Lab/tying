@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Appointment Entry</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Appointment Form</h1>
+      <form id="appointment-form">
+        <label for="name">Patient Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" required />
+
+        <label for="doctor">Doctor Name</label>
+        <input id="doctor" name="doctor" type="text" required />
+
+        <label for="price">Price</label>
+        <input id="price" name="price" type="number" step="0.01" required />
+
+        <div class="buttons">
+          <button type="submit">Submit</button>
+        </div>
+        <div style="display:flex; gap:8px; margin-top:8px; justify-content:center">
+          <button type="button" id="open-txt">Open TXT</button>
+        </div>
+      </form>
+
+      <div id="message" aria-live="polite"></div>
+      <hr />
+    </main>
+
+    <script src="main.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
